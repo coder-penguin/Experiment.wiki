@@ -58,3 +58,29 @@ Commands base of a manual (https://www.google.com/url?sa=t&rct=j&q=&esrc=s&sourc
     </code>.
 
    The default pad (primary address of device) is 22. You can check it in the device.
+
+5. Connect the device to PC. 
+
+   Connect the device to PC with a GPIB-USB cable.
+
+   Load a driver if needed. The following is the case you use a cable of Agilent82357B.
+
+   * Install a driver.
+ 
+     `wget https://linux-gpib.sourceforge.io/firmware/gpib_firmware-2008-08-10.tar.gz`   
+
+     `tar xvzf gpib_firmware-2008-08-10.tar.gz`
+
+   * Check bus and device number with `lsusb` .
+
+   * Load a driver with 
+
+     `/sbin/fxload -t fx2 -D /dev/bus/usb/(bus#)/(device#) -I /usr/local/share/usb/agilent_82357a/measat_releaseX1.8.hex`.
+
+   * Check and load again because of a system bug.
+
+   Initialize with `/usr/local/sbin/gpib_config` (with su).
+
+6. Test the connection.
+
+   You can test the connection with a sample code in [installed Linux GPIB package directory]/example/ibtest.

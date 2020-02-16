@@ -1,4 +1,3 @@
-# picoammeter
 
 Scripts to control a picoammeter via gpib.
 

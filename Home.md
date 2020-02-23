@@ -3,4 +3,4 @@ Welcome to the Experiment wiki!
 
 ## funcgen
 
-## Bosc
+## osc

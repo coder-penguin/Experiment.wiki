@@ -13,4 +13,4 @@
 
 3. Log in MySQL.
 
-   Type `mysql -uroot -p`. 
+   Type `mysql -u root -p`. 

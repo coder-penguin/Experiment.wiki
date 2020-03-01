@@ -18,3 +18,5 @@
 4. Create a new database.
 
    `mysql> CREATE DATABASE [your database name];` 
+
+   You can check if it created successfully: `mysql> SHOW DATABASES;`.

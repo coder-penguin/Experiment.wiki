@@ -14,3 +14,7 @@
 3. Log in MySQL.
 
    Type `mysql -u root -p`. 
+
+4. Create a new database.
+
+   `mysql> CREATE DATABASE [your database name];` 

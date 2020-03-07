@@ -70,6 +70,6 @@
 
    `mysql> SELECT * FROM animals;`
 
-   You can road tables:
+   You can road the database:
  
-   `mysqldump -u root -p example_db < example_db.dump`
+   `mysqldump -u root -p example_db < example_db.dump`.

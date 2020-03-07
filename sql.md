@@ -20,3 +20,37 @@
    `mysql> CREATE DATABASE [your database name];` 
 
    You can check if it created successfully: `mysql> SHOW DATABASES;`.
+
+5. Create a new table.
+
+   `mysql> USE [your database name];`
+
+   `mysql> CREATE TABLE [table name] ([column name1] [type1], [column name2] [type2], ...)`
+
+   You can select data types such as int, char and etc...
+
+   You can check if it created successfully: `mysql> SHOW TABLES;`.
+
+6. Insert data to the table.
+
+   `mysql> INSERT into [table name] VALUES (data column1, data column2, ...), (data column1, data column2, ...), ...;`
+
+   You can the table with `mysql> SELECT * FROM [table name];`
+
+7. Update data
+
+   If you want to update data already inserted, type `mysql> UPDATE [table name] SET [column name]=[new data];`.
+
+   You can pick up the row to be updated with `WHERE [selection condition]`
+
+8. Delete data
+
+   If you want to delete data in the table, type `DELETE from [table name] WHERE [selection condition]`
+
+   Or if you want to delete everything, type `TRUNCATE TABLE [table] [name]`
+
+9. Make a backup
+
+   You can make a backup with `mysqldump -u root -p [table name] > [file name]`
+
+   You can restore a table from a backup with `mysqldump -u root -p [table name] < [file name]`

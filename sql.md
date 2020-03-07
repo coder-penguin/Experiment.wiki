@@ -56,3 +56,19 @@
    You can make a backup with `mysqldump -u root -p [table name] > [file name]`
 
    You can restore a table from a backup with `mysqldump -u root -p [table name] < [file name]`
+
+#### example
+
+`mysql> CREATE DATABASE example_db;`
+
+`mysql> CREATE DATABASE animals;`
+
+`mysql> SHOW TABLES;`
+
+`mysql> USE animals;`
+
+`mysql> CREATE TABLE animals (id int, name varchar(255), phylum int, class int);`
+
+`mysql> INSERT into animals VALUES (0,'lion',0,0),(1,'penguin',0,1),(2,'snake',0,2),(3,'frog',0,3),(4,'tuna',0,4);`
+
+`mysql> SELECT * FROM animals;`

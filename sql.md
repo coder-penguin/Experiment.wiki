@@ -49,6 +49,8 @@
 
    Or if you want to delete everything, type `TRUNCATE TABLE [table name]`
 
+   If you need to delete the table itself, type `DROP TABLE [table name]`.
+
 9. Make a backup
 
    You can make a backup with `mysqldump -u root -p [table name] > [file name]`

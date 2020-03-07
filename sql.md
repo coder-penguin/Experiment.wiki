@@ -47,7 +47,7 @@
 
    If you want to delete data in the table, type `DELETE from [table name] WHERE [selection condition]`
 
-   Or if you want to delete everything, type `TRUNCATE TABLE [table] [name]`
+   Or if you want to delete everything, type `TRUNCATE TABLE [table name]`
 
 9. Make a backup
 

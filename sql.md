@@ -53,12 +53,12 @@
 
 9. Make a backup
 
-   You can make a backup with `mysqldump -u root -p [table name] > [file name]`
+   You can make a backup with `mysqldump -u root -p [database name] > [file name]`
 
-   You can restore a table from a backup with `mysqldump -u root -p [table name] < [file name]`
+   You can restore a table from a backup with `mysqldump -u root -p [database name] < [file name]`
 
 
-#### example
+****** **example** ******
 
    `mysql> CREATE DATABASE example_db;`
 
@@ -69,3 +69,7 @@
    `mysql> INSERT into animals VALUES (0,'lion',0,0),(1,'penguin',0,1),(2,'snake',0,2),(3,'frog',0,3),(4,'tuna',0,4);`
 
    `mysql> SELECT * FROM animals;`
+
+   You can road tables:
+ 
+   `mysqldump -u root -p example_db < example_db.dump`

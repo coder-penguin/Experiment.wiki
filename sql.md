@@ -62,11 +62,9 @@
 
    `mysql> CREATE DATABASE example_db;`
 
-   `mysql> CREATE DATABASE animals;`
-
    `mysql> SHOW TABLES;`
 
-   `mysql> USE animals;`
+   `mysql> USE example_db;`
 
    `mysql> CREATE TABLE animals (id int, name varchar(255), phylum int, class int);`
 

@@ -57,6 +57,7 @@
 
    You can restore a table from a backup with `mysqldump -u root -p [table name] < [file name]`
 
+
 #### example
 
    `mysql> CREATE DATABASE example_db;`
